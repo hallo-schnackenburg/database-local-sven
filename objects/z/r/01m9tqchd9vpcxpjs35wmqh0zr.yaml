@@ -44,9 +44,13 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Drohnenaufnahme zeigt die Elbe im Winter. Die Ufer und Felder sind schneebedeckt, vom Ufer ragen Buhnen in den Fluss. Das Bild wurde am 5. Januar 2026 mit einer DJI-Drohne aufgenommen.
-caption: Die verschneite Elbe mit Buhnen und Uferlandschaft, aufgenommen am 5. Januar 2026 mit einer Drohne.
-alt: Luftbild eines breiten Flusses in verschneiter Landschaft. Vom linken Ufer ragen mehrere schmale Buhnen ins Wasser, am Ufer stehen kahle Bäume.
+description: Die Drohnenaufnahme zeigt die Elbe im Winter. Die Ufer und Felder
+  sind schneebedeckt, vom Ufer ragen Buhnen in den Fluss. Das Bild wurde am 5.
+  Januar 2026 mit einer DJI-Drohne aufgenommen.
+caption: Die verschneite Elbe mit Buhnen und Uferlandschaft, aufgenommen am 5.
+  Januar 2026 mit einer Drohne.
+alt: Luftbild eines breiten Flusses in verschneiter Landschaft. Vom linken Ufer
+  ragen mehrere schmale Buhnen ins Wasser, am Ufer stehen kahle Bäume.
 tags:
   - Elbe
   - Natur
