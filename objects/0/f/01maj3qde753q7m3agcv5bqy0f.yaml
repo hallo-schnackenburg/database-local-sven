@@ -1,6 +1,6 @@
 id: 01maj3qde753q7m3agcv5bqy0f
 type: object:image:photo
-title: "Foto"
+title: Trauerkarte mit Kreuz und Gedicht
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
   - role: main
@@ -32,3 +32,20 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: Innenseiten einer Trauerkarte mit schwarzem Rahmen. Links steht ein
+  Gedicht eines sterbenden Soldaten an die Sterne, rechts ein Kreuz mit dem
+  Spruch „Im Osten und Westen da ragt manch Kreuz schlicht und klein, da liegen
+  sie stumm in langen Reihn. Für uns!“. Die Karte gehört zu einer Sammlung von
+  Ephemera aus drei Postkarten, einer Quittung und einer Trauerkarte.
+caption: Aufgeklappte Trauerkarte mit dem Gedicht „Euch Sternlein, euch leer ich
+  mein Herze aus“ und einem Kreuz.
+alt: Aufgeklappte Trauerkarte mit schwarzem Rahmen. Links steht ein Gedicht, das
+  mit „Euch Sternlein, euch leer ich mein Herze aus“ beginnt. Rechts ist ein
+  Kreuz mit dem Spruch „Im Osten und Westen da ragt manch Kreuz schlicht und
+  klein“.
+tags:
+  - Geschichte
+  - Historie
+checked:
+  at: 2026-12-23
+  by: svenfuchs
