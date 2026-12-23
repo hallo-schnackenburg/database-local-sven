@@ -9,7 +9,9 @@ files:
     sha256: 5acc1bb95b759a14f667957508a0bd7463a08714cc86c5d46c17e584f2316744
     mime: image/jpeg
     bytes: 165098
-credit: "Foto: B. Vogt"
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/2025/10/EJZ_01-2.jpg
+made_by:
+  - value: other
+    label: B. Vogt

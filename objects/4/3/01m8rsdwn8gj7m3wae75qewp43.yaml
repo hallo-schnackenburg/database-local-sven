@@ -9,7 +9,9 @@ files:
     sha256: 34af930b9058348e24513bea50a8a585ae1c5fe351f2ba019f0c76dbab6778fc
     mime: image/jpeg
     bytes: 606332
-credit: ©Hut & Mütze
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/20250906_121923.jpg
+made_by:
+  - value: other
+    label: Hut & Mütze

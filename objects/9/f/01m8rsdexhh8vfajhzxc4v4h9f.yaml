@@ -9,7 +9,8 @@ files:
     sha256: 7c853a114c949a4c0c214379cad635f14ef537918917450bfe465b0af95160d8
     mime: image/jpeg
     bytes: 323391
-credit: © Stephan Prieß
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/threema-20211028-111104428.jpg
+made_by:
+  - value: 01m9e2sar57rqg35h3507frbct

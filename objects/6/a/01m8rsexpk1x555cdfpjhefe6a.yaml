@@ -14,7 +14,7 @@ files:
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/20250306_194949.jpg
-depicted:
+about:
   - value: 01m8yrf2va1tkzv7mgaqrzyssz
     at:
       x: 0.8076

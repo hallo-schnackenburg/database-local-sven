@@ -9,7 +9,9 @@ files:
     sha256: 608f75c8e56b99705dd77044652a6514b7f4cf7dc2a9fe24ec4ff498a778fa81
     mime: image/jpeg
     bytes: 287733
-credit: ©VSB
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/WhatsApp-Bild-2025-04-03-um-17.43.17_4fe66a6a.jpg
+made_by:
+  - value: other
+    label: VSB
