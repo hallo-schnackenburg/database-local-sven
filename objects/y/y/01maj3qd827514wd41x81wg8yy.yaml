@@ -1,6 +1,6 @@
 id: 01maj3qd827514wd41x81wg8yy
 type: object:image:photo
-title: "Foto"
+title: Postkarte, Rückseite mit Feldpost-Stempel
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
   - role: main
@@ -32,3 +32,24 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: Rückseite einer handschriftlich beschriebenen Postkarte mit dem
+  Vermerk „Feldpost“. Sie trägt den Poststempel Lauban vom 17.6.1915 und einen
+  violetten Briefstempel eines Reserve-Lazaretts. Links steht gedruckt der
+  Verlagsvermerk „C. Schwager Nachfolger, Dresden“. Die Karte gehört zu einer
+  Gruppe von Ephemera aus Postkarten, einer Quittung und einer Trauerkarte.
+date:
+  - value: 1915-06-17
+caption: Feldpostkarte aus Lauban, abgestempelt am 17. Juni 1915, Rückseite mit
+  Text, Adresse und Stempeln.
+alt: Rückseite einer alten Postkarte mit handschriftlichem Text und Adresse.
+  Rechts oben ein runder Poststempel „Lauban 17.6.15“, daneben ein violetter
+  Stempel und der Vermerk „Feldpost“.
+tags:
+  - Geschichte
+  - Historie
+  - Ephemera
+  - Postkarte
+  - Feldpost
+checked:
+  at: 2026-12-23
+  by: svenfuchs

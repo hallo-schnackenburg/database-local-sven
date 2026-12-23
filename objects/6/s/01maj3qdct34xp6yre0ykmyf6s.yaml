@@ -1,6 +1,6 @@
 id: 01maj3qdct34xp6yre0ykmyf6s
 type: object:image:photo
-title: "Foto"
+title: Rechnung der Eisenhandlung Eduard Schubert
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
   - role: main
@@ -32,3 +32,24 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: Fotografie eines Rechnungsbogens der Eisenhandlung Eduard Schubert,
+  Kaiser-Wilhelm-Platz 10 in Zittau. Der Briefkopf nennt das Warenangebot, etwa
+  Eisen, Träger, Ofenbau-Artikel und Werkzeuge. Die Rechnung ist auf den 29.
+  November 1913 datiert, ein Posten über einen I-Träger ist handschriftlich
+  eingetragen, unten steht ein Stempel und die Unterschrift. Das Blatt gehört zu
+  einer Gruppe alter Papiere (Ephemera) aus Postkarten, einer Quittung und einer
+  Trauerkarte.
+date:
+  - value: 1913-11-29
+caption: Rechnung der Eisenhandlung Eduard Schubert in Zittau vom 29. November
+  1913, Teil einer Sammlung alter Papiere.
+alt: Handschriftlich ausgefüllter Rechnungsbogen der Eisenhandlung Eduard
+  Schubert aus Zittau mit Firmenzeichen und Warenliste im Kopf, datiert 29.
+  November 1913.
+tags:
+  - Geschichte
+  - Historie
+  - Ephemera
+checked:
+  at: 2026-12-23
+  by: svenfuchs

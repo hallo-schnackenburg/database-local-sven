@@ -1,6 +1,6 @@
 id: 01maj3qd9sj98pd2h00ehdmpv4
 type: object:image:photo
-title: "Foto"
+title: Postkarte Feldgottesdienst in Roulers
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
   - role: main
@@ -32,3 +32,25 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+description: "Historische Postkarte aus dem Ersten Weltkrieg. Sie zeigt einen
+  Feldgottesdienst in Roulers zum Geburtstag des Kaisers, 1914/15. Auf dem
+  Marktplatz sind viele Soldaten angetreten, rechts steht ein Gebäude mit
+  Dachreiter. Die Karte gehört zu einer Gruppe von Ephemera: drei Postkarten,
+  eine Quittung und eine Trauerkarte."
+date:
+  - value: 1915?
+caption: Postkarte „Weltkrieg 1914-15 – Roulers – Feldgottesdienst am
+  Geburtsfest Sr. Maj. des Kaisers“.
+alt: "Alte Postkarte: Auf einem Marktplatz mit Kopfsteinpflaster und
+  Giebelhäusern stehen viele Soldaten in Reihen um eine Laterne. Oben steht die
+  Überschrift „Weltkrieg 1914-15 - Roulers - Feldgottesdienst am Geburtsfest Sr.
+  Maj. des Kaisers.“"
+tags:
+  - Geschichte
+  - Historie
+  - Ephemera
+  - Postkarte
+  - Weltkrieg
+checked:
+  at: 2026-12-23
+  by: svenfuchs
