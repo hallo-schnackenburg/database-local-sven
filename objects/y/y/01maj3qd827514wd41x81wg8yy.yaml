@@ -1,0 +1,62 @@
+id: 01maj3qd827514wd41x81wg8yy
+type: object:document:postcard
+title: Feldpostkarte aus Lauban, Rückseite
+parent: 01maj3q8x8zjjj7hrc5ds6pw5v
+files:
+  - role: page
+    original_name: postkarte-1.png
+    path: files/43/70/43704d81f7fcdf64b96588c1b1f8680c9756c33c27dcbcf79683adc473cf0ee1/original.png
+    sha256: 43704d81f7fcdf64b96588c1b1f8680c9756c33c27dcbcf79683adc473cf0ee1
+    mime: image/png
+    bytes: 8868846
+    width: 4224
+    height: 2728
+    variants:
+      - kind: preview
+        path: files/43/70/43704d81f7fcdf64b96588c1b1f8680c9756c33c27dcbcf79683adc473cf0ee1/preview-400.15a6a04c0609.jpg
+        sha256: 15a6a04c06091d1cee8203c3aeead17f54779a80fd64c0721c89b54aee13c7ef
+        mime: image/jpeg
+        bytes: 28146
+        width: 400
+        height: 258
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/43/70/43704d81f7fcdf64b96588c1b1f8680c9756c33c27dcbcf79683adc473cf0ee1/web-2000.ed44bc394370.jpg
+        sha256: ed44bc39437015fad854c30d2d134ec5c106bfbd18078b8f53022f9ea0cdb511
+        mime: image/jpeg
+        bytes: 322163
+        width: 2000
+        height: 1292
+        generator:
+          name: browser-canvas
+          version: "2"
+    transcript:
+      digest: ba8a9c277b9fb96f954107be9fd9903326c679d5
+      model: claude-opus-5-6
+      checked:
+        at: 2026-12-23
+        by: svenfuchs
+    num: 1
+description: Rückseite einer handschriftlich beschriebenen Postkarte mit dem
+  Vermerk „Feldpost“. Sie trägt den Poststempel Lauban vom 17.6.1915 und einen
+  violetten Briefstempel eines Reserve-Lazaretts. Links steht gedruckt der
+  Verlagsvermerk „C. Schwager Nachfolger, Dresden“. Die Karte gehört zu einer
+  Gruppe von Ephemera aus Postkarten, einer Quittung und einer Trauerkarte.
+date:
+  - value: 1915-06-17
+caption: Feldpostkarte aus Lauban, abgestempelt am 17. Juni 1915, Rückseite mit
+  Text, Adresse und Stempeln.
+alt: Rückseite einer alten Postkarte mit handschriftlichem Text und Adresse.
+  Rechts oben ein runder Poststempel „Lauban 17.6.15“, daneben ein violetter
+  Stempel und der Vermerk „Feldpost“.
+tags:
+  - Geschichte
+  - Historie
+  - Ephemera
+  - Postkarte
+  - Feldpost
+checked:
+  at: 2026-12-23
+  by: svenfuchs
