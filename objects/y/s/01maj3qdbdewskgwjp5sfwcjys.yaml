@@ -32,6 +32,9 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+    transcript:
+      digest: "b33142dd0eb696d0f2f00b9fd6d14b623f57409c"
+      model: claude-opus-5-6
 description: Die Rückseite einer Postkarte aus der Zeit des Deutschen Reichs.
   Links steht eine handschriftliche Nachricht, rechts die Anschrift „Frau
   Stadtrat Floegel und Fräulein Tochter aus Lauban, zur Zeit Brückenberg
