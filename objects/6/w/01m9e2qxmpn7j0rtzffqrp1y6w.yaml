@@ -40,13 +40,15 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Andrea Rosowski im Porträt bei der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
-alt: Lächelnde Andrea Rosowski mit Brille und halblangem hellem Haar vor einer cremefarbenen Wand.
+caption: Andrea Rosowski im Porträt bei der gemeinsamen Adventsfeier der Vereine
+  am 5. Dezember 2026 in Schnackenburg.
+alt: Lächelnde Andrea Rosowski mit Brille und halblangem hellem Haar vor einer
+  cremefarbenen Wand.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-about:
-  - 01m8yrf2v982k4z0v7ec91g2ns
 checked:
   at: 2026-12-18
+depicted:
+  - value: 01m8yrf2v982k4z0v7ec91g2ns
