@@ -1,0 +1,34 @@
+id: 01maj3qdct34xp6yre0ykmyf6s
+type: object:image:photo
+title: "Foto"
+parent: 01maj3q8x8zjjj7hrc5ds6pw5v
+files:
+  - role: main
+    original_name: quittung-1.png
+    path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/original.png
+    sha256: 052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3
+    mime: image/png
+    bytes: 3781519
+    width: 2108
+    height: 2252
+    variants:
+      - kind: preview
+        path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/preview-400.247ee3cf6f00.jpg
+        sha256: 247ee3cf6f00b295ad54c644bab1bdac0ecade71f88d2b0996529986fe405f30
+        mime: image/jpeg
+        bytes: 33910
+        width: 374
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/web-2000.8fa1a74448ac.jpg
+        sha256: 8fa1a74448ac9dbd0d335056b2fc7743dae955fc921fc967aebd0c4d86f8d111
+        mime: image/jpeg
+        bytes: 415998
+        width: 1872
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "2"

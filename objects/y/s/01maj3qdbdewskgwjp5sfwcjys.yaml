@@ -1,0 +1,34 @@
+id: 01maj3qdbdewskgwjp5sfwcjys
+type: object:image:photo
+title: "Foto"
+parent: 01maj3q8x8zjjj7hrc5ds6pw5v
+files:
+  - role: main
+    original_name: postkarte-3.png
+    path: files/99/39/993919d5afa3b8829c40b1399f5a40e09478a14408eddc2f40238f0b4fb85fe1/original.png
+    sha256: 993919d5afa3b8829c40b1399f5a40e09478a14408eddc2f40238f0b4fb85fe1
+    mime: image/png
+    bytes: 5368359
+    width: 2492
+    height: 1612
+    variants:
+      - kind: preview
+        path: files/99/39/993919d5afa3b8829c40b1399f5a40e09478a14408eddc2f40238f0b4fb85fe1/preview-400.423406724981.jpg
+        sha256: 423406724981acfbee08a7c5a89456a9c4cd58e84660110a2070060aaafb979e
+        mime: image/jpeg
+        bytes: 38876
+        width: 400
+        height: 259
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/99/39/993919d5afa3b8829c40b1399f5a40e09478a14408eddc2f40238f0b4fb85fe1/web-2000.1f0f91c747a5.jpg
+        sha256: 1f0f91c747a51c538d670aa942bb222fc1c7605bcec2e2b7902dfed74392c691
+        mime: image/jpeg
+        bytes: 511484
+        width: 2000
+        height: 1294
+        generator:
+          name: browser-canvas
+          version: "2"

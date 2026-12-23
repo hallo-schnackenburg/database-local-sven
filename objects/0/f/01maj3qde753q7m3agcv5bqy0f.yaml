@@ -1,0 +1,34 @@
+id: 01maj3qde753q7m3agcv5bqy0f
+type: object:image:photo
+title: "Foto"
+parent: 01maj3q8x8zjjj7hrc5ds6pw5v
+files:
+  - role: main
+    original_name: trauerkarte-1.png
+    path: files/52/bd/52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d/original.png
+    sha256: 52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d
+    mime: image/png
+    bytes: 4410549
+    width: 2382
+    height: 1716
+    variants:
+      - kind: preview
+        path: files/52/bd/52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d/preview-400.9f3ce65954b3.jpg
+        sha256: 9f3ce65954b3a8091e41cd1e33e61bed25db2ce08577e10e68e0b9c2b2d320de
+        mime: image/jpeg
+        bytes: 30642
+        width: 400
+        height: 288
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/52/bd/52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d/web-2000.8932d839519c.jpg
+        sha256: 8932d839519c326b46b5551dc0fcc943c0b421118221a1088bc79dd59f2fcbc3
+        mime: image/jpeg
+        bytes: 468980
+        width: 2000
+        height: 1441
+        generator:
+          name: browser-canvas
+          version: "2"
