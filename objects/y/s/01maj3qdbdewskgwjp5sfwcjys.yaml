@@ -1,6 +1,6 @@
 id: 01maj3qdbdewskgwjp5sfwcjys
 type: object:image:photo
-title: Postkarte, Rückseite mit Adresse und Briefmarke
+title: Postkarte an Frau Stadtrat Floegel, Rückseite
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
   - role: main
@@ -37,14 +37,19 @@ description: Die Rückseite einer Postkarte aus der Zeit des Deutschen Reichs.
   Stadtrat Floegel und Fräulein Tochter aus Lauban, zur Zeit Brückenberg
   (Schlesien), Villa Bergfrieden“. Oben rechts sind eine 5-Pfennig-Marke und ein
   Poststempel zu sehen. Die Karte gehört zu einer Gruppe von Ephemera im Archiv.
-caption: Rückseite einer alten Postkarte mit handschriftlicher Nachricht,
-  Adresse und Briefmarke.
-alt: Rückseite einer Postkarte mit handschriftlichem Text, einer grünen
-  Briefmarke „Deutsches Reich“ zu 5 Pfennig und Poststempel. Die Adresse lautet
-  an Frau Stadtrat Floegel in Brückenberg (Schlesien).
+caption: Rückseite einer Postkarte aus der Zeit des Deutschen Reichs, adressiert
+  an Frau Stadtrat Floegel in Brückenberg (Schlesien) – Teil einer Sammlung von
+  Ephemera im Archiv.
+alt: "Rückseite einer Postkarte mit dem Aufdruck „Postkarte“. Links steht eine
+  handschriftliche Nachricht, rechts die handschriftliche Anschrift an Frau
+  Stadtrat Floegel und Fräulein Tochter aus Lauban, zur Zeit Brückenberg
+  (Schlesien), Villa Bergfrieden. Oben rechts klebt eine grüne
+  5-Pfennig-Briefmarke "
 tags:
   - Geschichte
   - Historie
+  - Ephemera
+  - Postkarte
 checked:
   at: 2026-12-23
   by: svenfuchs
