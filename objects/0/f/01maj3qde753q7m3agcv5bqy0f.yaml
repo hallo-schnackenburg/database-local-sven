@@ -1,9 +1,9 @@
 id: 01maj3qde753q7m3agcv5bqy0f
-type: object:image:photo
+type: object:document:postcard
 title: Trauerkarte mit Kreuz und Gedicht
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
-  - role: main
+  - role: page
     original_name: trauerkarte-1.png
     path: files/52/bd/52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d/original.png
     sha256: 52bd95b90b90fcd4985fa174c9c2f59dec276fb3d1c4a951602ea62a9ce2d31d
@@ -38,6 +38,7 @@ files:
       checked:
         at: 2026-12-23
         by: svenfuchs
+    num: 1
 description: Innenseiten einer Trauerkarte mit schwarzem Rahmen. Links steht ein
   Gedicht eines sterbenden Soldaten an die Sterne, rechts ein Kreuz mit dem
   Spruch „Im Osten und Westen da ragt manch Kreuz schlicht und klein, da liegen
