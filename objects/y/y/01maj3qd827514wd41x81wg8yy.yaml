@@ -33,7 +33,7 @@ files:
           name: browser-canvas
           version: "2"
     transcript:
-      digest: 253a63b3e88b94bb2fc5cfd784babd29976364c9
+      digest: ba8a9c277b9fb96f954107be9fd9903326c679d5
       model: claude-opus-5-6
       checked:
         at: 2026-12-23
