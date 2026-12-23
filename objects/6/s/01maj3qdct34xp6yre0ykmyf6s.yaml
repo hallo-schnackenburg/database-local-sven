@@ -1,9 +1,9 @@
 id: 01maj3qdct34xp6yre0ykmyf6s
-type: object:image:photo
+type: object:document
 title: Quittierte Rechnung der Eisenhandlung Eduard Schubert
 parent: 01maj3q8x8zjjj7hrc5ds6pw5v
 files:
-  - role: main
+  - role: page
     original_name: quittung-1.png
     path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/original.png
     sha256: 052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3
@@ -38,6 +38,7 @@ files:
       checked:
         at: 2026-12-23
         by: svenfuchs
+    num: 1
 description: Fotografie eines Rechnungsbogens der Eisenhandlung Eduard Schubert,
   Kaiser-Wilhelm-Platz 10 in Zittau. Der Briefkopf nennt das Warenangebot, etwa
   Eisen, Träger, Ofenbau-Artikel und Werkzeuge. Die Rechnung ist auf den 29.
