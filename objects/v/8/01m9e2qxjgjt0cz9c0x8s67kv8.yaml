@@ -40,13 +40,16 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-caption: Vortrag Stephan Prieß und Gäste der gemeinsamen Adventsfeier der Vereine am 5. Dezember 2026 in Schnackenburg.
-alt: Blick über die Köpfe der sitzenden Gäste in einen Saal mit orangefarbenen Vorhängen und Sternen als Dekoration. Vorne steht eine Person vor einer Leinwand.
+caption: Vortrag Stephan Prieß und Gäste der gemeinsamen Adventsfeier der
+  Vereine am 5. Dezember 2026 in Schnackenburg.
+alt: Blick über die Köpfe der sitzenden Gäste in einen Saal mit orangefarbenen
+  Vorhängen und Sternen als Dekoration. Vorne steht eine Person vor einer
+  Leinwand.
 tags:
   - Schnackenburg
   - Vereine
   - Veranstaltungen
-about:
-  - 01m9e2sar57rqg35h3507frbct
 checked:
   at: 2026-12-18
+about:
+  - value: 01m9e2sar57rqg35h3507frbct
