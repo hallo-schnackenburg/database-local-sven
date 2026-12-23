@@ -9,7 +9,9 @@ files:
     sha256: 640a8f9d2bf85bb8fd3f9a2870990e5f58d01671a8e98c647fc463fafb28e8f0
     mime: image/jpeg
     bytes: 187954
-credit: ©Köpke Kreativ
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/Koepke-Kreativ-11.jpg
+made_by:
+  - value: other
+    label: Köpke Kreativ

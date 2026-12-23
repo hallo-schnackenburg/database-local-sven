@@ -20,7 +20,7 @@ files:
 import:
   from: images
   url: https://schnackenburg.de/wp-content/uploads/Buergermeister.jpg
-depicted:
+about:
   - value: 01m8yrf2vajskqe7jdxya3yaqq
     at:
       x: 0.5112
