@@ -32,6 +32,9 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+    transcript:
+      digest: "c2c5cffff2ba34cc29914afa41dd732d05b86952"
+      model: claude-opus-5-6
 description: "Historische Postkarte aus dem Ersten Weltkrieg. Sie zeigt einen
   Feldgottesdienst in Roulers zum Geburtstag des Kaisers, 1914/15. Auf dem
   Marktplatz sind viele Soldaten angetreten, rechts steht ein Gebäude mit
