@@ -32,6 +32,12 @@ files:
         generator:
           name: browser-canvas
           version: "2"
+    transcript:
+      digest: "830183d224e1b5f59da2884c19aff192c868e7ce"
+      model: claude-opus-5-6
+      checked:
+        at: 2026-12-23
+        by: svenfuchs
 description: Fotografie eines Rechnungsbogens der Eisenhandlung Eduard Schubert,
   Kaiser-Wilhelm-Platz 10 in Zittau. Der Briefkopf nennt das Warenangebot, etwa
   Eisen, Träger, Ofenbau-Artikel und Werkzeuge. Die Rechnung ist auf den 29.
