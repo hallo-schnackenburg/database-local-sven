@@ -44,11 +44,19 @@ files:
         generator:
           name: browser-canvas
           version: "1"
-description: Die Luftaufnahme zeigt die Elbe im Winter. Das Ufer und die Felder sind verschneit, rechts liegen Häuser mit weißen Dächern. Die Aufnahme stammt von einer Drohne (DJI) vom 5. Januar 2026 und gehört zu einer Serie von 13 Bildern.
-caption: Blick aus der Luft auf die verschneite Elbe und ihre Uferlandschaft, Drohnenaufnahme vom 5. Januar 2026.
-alt: Luftbild eines breiten, dunklen Flusses, umgeben von schneebedeckten Wiesen und Feldern. Rechts im Bild liegen Häuser mit schneebedeckten Dächern.
+description: Die Luftaufnahme zeigt die Elbe im Winter. Das Ufer und die Felder
+  sind verschneit, rechts liegen Häuser mit weißen Dächern. Die Aufnahme stammt
+  von einer Drohne (DJI) vom 5. Januar 2026 und gehört zu einer Serie von 13
+  Bildern.
+caption: Blick aus der Luft auf die verschneite Elbe und ihre Uferlandschaft,
+  Drohnenaufnahme vom 5. Januar 2026.
+alt: Luftbild eines breiten, dunklen Flusses, umgeben von schneebedeckten Wiesen
+  und Feldern. Rechts im Bild liegen Häuser mit schneebedeckten Dächern.
 tags:
   - Elbe
   - Natur
 checked:
   at: 2026-12-20
+found_at:
+  - value: other
+    label: Stadtbüro
