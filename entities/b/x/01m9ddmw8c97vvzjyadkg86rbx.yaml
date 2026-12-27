@@ -14,3 +14,5 @@ description: Jahreshauptversammlung des Vereins Hallo Schnackenburg – Verein f
   Medien und Kommunikation e.V.
 place:
   - value: 01ma4mh150w4bbqma38ah5sggy
+recurring: true
+schedule: jährlich
