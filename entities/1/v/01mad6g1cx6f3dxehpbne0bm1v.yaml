@@ -4,9 +4,11 @@ name:
   - value: Fähre Ilka
 tags:
   - Fähre
-owner:
-  - value: 01m9ayvbex4pfnpnvrcbyhmjej
 place:
   - value: 01maa7nvebdge0y95ds7a0bete
   - value: 01m8yrf2vaa1394b5mqdy7fbd4
 description: Fähre in Schnackenburg an der Elbe, die der Stadt Schnackenburg gehört.
+relations:
+  - kind: possession
+    name: owned
+    with: 01m9ayvbex4pfnpnvrcbyhmjej
