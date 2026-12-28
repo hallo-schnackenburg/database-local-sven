@@ -1,0 +1,63 @@
+id: 01maj3qdct34xp6yre0ykmyf6s
+type: object:document:receipt
+title: Rechnung der Eisenhandlung Eduard Schubert
+parent: 01maj3q8x8zjjj7hrc5ds6pw5v
+files:
+  - role: page
+    original_name: quittung-1.png
+    path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/original.png
+    sha256: 052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3
+    mime: image/png
+    bytes: 3781519
+    width: 2108
+    height: 2252
+    variants:
+      - kind: preview
+        path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/preview-400.247ee3cf6f00.jpg
+        sha256: 247ee3cf6f00b295ad54c644bab1bdac0ecade71f88d2b0996529986fe405f30
+        mime: image/jpeg
+        bytes: 33910
+        width: 374
+        height: 400
+        generator:
+          name: browser-canvas
+          version: "2"
+      - kind: web
+        path: files/05/26/052604d647ed0f237757e0a21f4678c5d4f0f243d9970e18bd2d24f1072c9aa3/web-2000.8fa1a74448ac.jpg
+        sha256: 8fa1a74448ac9dbd0d335056b2fc7743dae955fc921fc967aebd0c4d86f8d111
+        mime: image/jpeg
+        bytes: 415998
+        width: 1872
+        height: 2000
+        generator:
+          name: browser-canvas
+          version: "2"
+    transcript:
+      digest: "830183d224e1b5f59da2884c19aff192c868e7ce"
+      model: claude-opus-5-6
+      checked:
+        at: 2026-12-23
+        by: svenfuchs
+    num: 1
+description: Fotografie eines Rechnungsbogens der Eisenhandlung Eduard Schubert,
+  Kaiser-Wilhelm-Platz 10 in Zittau. Der Briefkopf nennt das Warenangebot, etwa
+  Eisen, Träger, Ofenbau-Artikel und Werkzeuge. Die Rechnung ist auf den 29.
+  November 1913 datiert, ein Posten über einen I-Träger ist handschriftlich
+  eingetragen, unten steht ein Stempel und die Unterschrift. Das Blatt gehört zu
+  einer Gruppe alter Papiere (Ephemera) aus Postkarten, einer Quittung und einer
+  Trauerkarte.
+date:
+  - value: 1913-11-29
+caption: Rechnung der Eisenhandlung Eduard Schubert in Zittau vom 29. November
+  1913, Teil einer Sammlung alter Papiere (Ephemera).
+alt: Handschriftlich ausgefüllter Rechnungsbogen der Eisenhandlung Eduard
+  Schubert aus Zittau mit Firmenzeichen und Warenliste im Briefkopf, datiert 29.
+  November 1913. Unten stehen ein Stempel, ein Vermerk über den erhaltenen
+  Betrag und die Unterschrift Eduard Schubert.
+tags:
+  - Geschichte
+  - Historie
+  - Ephemera
+checked:
+  at: 2026-12-23
+  by: svenfuchs
