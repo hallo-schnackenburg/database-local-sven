@@ -32,6 +32,9 @@ files:
           name: browser-canvas
           version: "2"
     num: 1
+    transcript:
+      digest: "377baa3aba74755b5c9cd1e28926617eba1edcdb"
+      model: claude-opus-5-6
   - role: page
     original_name: lkah_a_9_nr._2051_aufn._002.jpg
     path: files/ea/bc/eabcc6b0dba16c2bd4d8cd3f893559092908779c95dfb509eb748448d3e6de11/original.jpg
