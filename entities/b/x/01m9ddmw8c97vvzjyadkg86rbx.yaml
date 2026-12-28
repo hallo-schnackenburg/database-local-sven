@@ -16,3 +16,5 @@ recurring: true
 rule:
   rrule: FREQ=YEARLY;BYMONTH=1;BYDAY=-1FR
   start: 2027-01-29T18:00
+dates:
+  - start: 2027-01-30T18:00
