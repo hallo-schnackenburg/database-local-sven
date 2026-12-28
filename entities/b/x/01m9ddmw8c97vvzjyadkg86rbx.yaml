@@ -3,8 +3,6 @@ type: event
 parent: 01m9ddmd9qgnddwpaht92n1j2f
 name:
   - value: JHV Hallo Schnackenburg
-dates:
-  - start: 2027-01-29T18:00
 tags:
   - Jahreshauptversammlung
   - Verein
@@ -15,4 +13,6 @@ description: Jahreshauptversammlung des Vereins Hallo Schnackenburg – Verein f
 place:
   - value: 01ma4mh150w4bbqma38ah5sggy
 recurring: true
-schedule: jährlich
+rule:
+  rrule: FREQ=YEARLY;BYMONTH=1;BYDAY=-1FR
+  start: 2027-01-29T18:00
